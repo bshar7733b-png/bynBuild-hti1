@@ -1,0 +1,23 @@
+name: bila_quyud_vpn
+description: تطبيق VPN عربي — اتصال تلقائي بأي شبكة بلا قيود
+publish_to: "none"
+version: 2.0.0+2
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  openvpn_flutter: ^2.0.2
+  connectivity_plus: ^6.0.5
+  shared_preferences: ^2.3.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
